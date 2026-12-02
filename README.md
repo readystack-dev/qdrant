@@ -6,13 +6,13 @@
 
 # Qdrant: ReadyStack build kit
 
-The offline build kit for the Docker image `readystack/qdrant:v1.20.2-CE-ubuntu24.04-r3`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
+The offline build kit for the Docker image `readystack/qdrant:v1.20.3-CE-ubuntu24.04-r1`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
-- Release: [v1.20.2-CE-ubuntu24.04-r3](https://github.com/readystack-dev/qdrant/releases/tag/v1.20.2-CE-ubuntu24.04-r3)
-- Image: [`docker.io/readystack/qdrant:v1.20.2-CE-ubuntu24.04-r3`](https://hub.docker.com/r/readystack/qdrant/tags), manifest digest `sha256:05f1c2e2f6e452fcfe234a5a90ccee89760b9235bb3e1c224c7a48735cac0795`
+- Release: [v1.20.3-CE-ubuntu24.04-r1](https://github.com/readystack-dev/qdrant/releases/tag/v1.20.3-CE-ubuntu24.04-r1)
+- Image: [`docker.io/readystack/qdrant:v1.20.3-CE-ubuntu24.04-r1`](https://hub.docker.com/r/readystack/qdrant/tags), manifest digest `sha256:9a2ed210456d8806492087e15349c5838bd615573ab44abf23c7293590d3b6f2`
 - Product page: https://readystack.dev/products/qdrant
 - Source and build recipe: https://readystack.dev/products/qdrant/recipe
-- Build trail: https://readystack.dev/products/qdrant/trail/v1.20.2-CE-ubuntu24.04-r3
+- Build trail: https://readystack.dev/products/qdrant/trail/v1.20.3-CE-ubuntu24.04-r1
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=qdrant
 
 ## The image
@@ -31,19 +31,19 @@ From the upstream project's own description: https://github.com/qdrant/qdrant.
 
 ## This release
 
-- Docker Scout policy grade at release: **A** (94%), graded 2026-11-27 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
+- Docker Scout policy grade at release: **A** (94%), graded 2026-12-02 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
   - Docker Scout counts 96 packages with copyleft licences (GPL, LGPL, MPL), all of them operating-system packages (it counts only packages whose licence it can read; the SBOM lists every component).
 - Signed with ReadyStack's release key (fingerprint `04daa92344a52dbc`): https://readystack.dev/keys/cosign.pub.
 - Runs as a non-root user (`qdrant`).
 - Attestations on the image: an SPDX SBOM and SLSA provenance v1.
-- Rebuilt from this kit with network egress blocked on 2026-11-27; the rebuilt image digest is the published one.
+- Rebuilt from this kit with network egress blocked on 2026-12-02; the rebuilt image digest is the published one.
 - Base: Ubuntu 24.04.
 
 The current grade, measured again every day, is on https://readystack.dev/products/qdrant.
 
 ## Download
 
-From the [v1.20.2-CE-ubuntu24.04-r3 release](https://github.com/readystack-dev/qdrant/releases/tag/v1.20.2-CE-ubuntu24.04-r3): `ReadyStack-qdrant-v1.20.2-CE-ubuntu24.04-r3.tar.gz` (920.7 MB), SHA-256 `58b67c8cc6a1908fa58ac45250b52f742f379c4eabe150252a74b38c88177f09`.
+From the [v1.20.3-CE-ubuntu24.04-r1 release](https://github.com/readystack-dev/qdrant/releases/tag/v1.20.3-CE-ubuntu24.04-r1): `ReadyStack-qdrant-v1.20.3-CE-ubuntu24.04-r1.tar.gz` (921.6 MB), SHA-256 `ffbc940ec000df8ba69f3a5c3ce6108c0dc962f00a52f2904b418106288e95bb`.
 
 ```sh
 sha256sum --check --ignore-missing SHA256SUMS
@@ -55,18 +55,18 @@ The rebuild statement is signed with the ReadyStack release key. Check the signa
 
 ```sh
 cosign verify-blob --key https://readystack.dev/keys/cosign.pub \
-  --bundle ReadyStack-qdrant-v1.20.2-CE-ubuntu24.04-r3.rebuild.json.sigstore ReadyStack-qdrant-v1.20.2-CE-ubuntu24.04-r3.rebuild.json
+  --bundle ReadyStack-qdrant-v1.20.3-CE-ubuntu24.04-r1.rebuild.json.sigstore ReadyStack-qdrant-v1.20.3-CE-ubuntu24.04-r1.rebuild.json
 ```
 
 Unpack with `-p` so file modes are kept, then follow the kit's own README.md and docs/REBUILD.md:
 
 ```sh
-tar -xpzf ReadyStack-qdrant-v1.20.2-CE-ubuntu24.04-r3.tar.gz
-cd v1.20.2-CE-ubuntu24.04-r3
+tar -xpzf ReadyStack-qdrant-v1.20.3-CE-ubuntu24.04-r1.tar.gz
+cd v1.20.3-CE-ubuntu24.04-r1
 less README.md docs/REBUILD.md
 ```
 
-The build trail (`ReadyStack-qdrant-v1.20.2-CE-ubuntu24.04-r3.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
+The build trail (`ReadyStack-qdrant-v1.20.3-CE-ubuntu24.04-r1.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
 
 ## This repository
 

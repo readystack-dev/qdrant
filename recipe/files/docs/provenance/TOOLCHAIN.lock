@@ -57,7 +57,7 @@
     }
   ],
   "build_method": "source-rebuild-rust",
-  "chain_id": 1287,
+  "chain_id": 1372,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
@@ -72,7 +72,7 @@
       "role": "offline_builder"
     },
     {
-      "digest": "sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289",
+      "digest": "sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2",
       "ref": "ubuntu:24.04",
       "role": "base"
     }
@@ -88,15 +88,15 @@
   "source": {
     "builder_image": "rust:1.98.1-bookworm",
     "cargo_features": [],
-    "commit": "23065a0bf6857c3e5da45f6c8939cc746cc0580e",
-    "commit_epoch": 1794820336,
-    "ref": "v1.20.2",
+    "commit": "0e7061a7ad2e0660ca7507ad154eb2e95e6f51c6",
+    "commit_epoch": 1796123238,
+    "ref": "v1.20.3",
     "repo": "https://github.com/qdrant/qdrant",
     "rust_toolchain": "1.98.1",
     "rust_version_required": "1.98",
-    "source_date_epoch": 1795672785,
+    "source_date_epoch": 1796191689,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release v1.20.2-CE-ubuntu24.04-r3 was cut (2026-11-26T05:59:45Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 23065a0bf685, dated 2026-11-16T09:12:16Z (source.commit_epoch).",
+    "source_date_epoch_provenance": "the time release v1.20.3-CE-ubuntu24.04-r1 was cut (2026-12-02T06:08:09Z), by scripts/retarget.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 0e7061a7ad2e, dated 2026-12-01T11:07:18Z (source.commit_epoch).",
     "vendor_build": {
       "archive": "zip",
       "dst": "/qdrant/static",
@@ -108,5 +108,5 @@
       "zip_subdir": "dist"
     }
   },
-  "version": "v1.20.2"
+  "version": "v1.20.3"
 }

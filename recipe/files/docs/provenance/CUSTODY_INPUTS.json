@@ -2,8 +2,8 @@
   "schema": "kitforge.custody_inputs.v1",
   "slug": "qdrant",
   "repo": "https://github.com/qdrant/qdrant",
-  "ref": "v1.20.2",
-  "commit": "23065a0bf6857c3e5da45f6c8939cc746cc0580e",
+  "ref": "v1.20.3",
+  "commit": "0e7061a7ad2e0660ca7507ad154eb2e95e6f51c6",
   "edition": "CE",
   "ce_audit": {
     "ce_only": true,

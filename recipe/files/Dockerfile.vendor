@@ -4,14 +4,14 @@
 FROM rust:1.98.1-bookworm@sha256:93ce27a88655056a51dbdd8f5f2d7ddc071c7b0070fb288a37b5a285fc83971e AS cargovendor
 RUN apt-get update && apt-get install -y --no-install-recommends git ca-certificates curl pkg-config && rm -rf /var/lib/apt/lists/*
 WORKDIR /src
-RUN git clone --depth 1 --branch v1.20.2 -q https://github.com/qdrant/qdrant . && test "$(git rev-parse HEAD)" = 23065a0bf6857c3e5da45f6c8939cc746cc0580e
+RUN git clone --depth 1 --branch v1.20.3 -q https://github.com/qdrant/qdrant . && test "$(git rev-parse HEAD)" = 0e7061a7ad2e0660ca7507ad154eb2e95e6f51c6
 RUN mkdir -p .cargo && cargo vendor --locked vendor > .cargo/config.toml && rm -rf .git
-FROM ubuntu:24.04@sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289 AS webvault
+FROM ubuntu:24.04@sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2 AS webvault
 RUN apt-get update && apt-get install -y --no-install-recommends curl ca-certificates unzip && rm -rf /var/lib/apt/lists/*
 RUN curl -fsSL -o /tmp/wv.zip https://github.com/qdrant/qdrant-web-ui/releases/download/v0.2.18/dist-qdrant.zip && \
     echo "fdce24c04ec1627d2369cb8fe610ee06ad9236f82aad214aa7f294ac37372859  /tmp/wv.zip" | sha256sum -c - && \
     mkdir -p /tmp/wvx /web-vault && unzip -q /tmp/wv.zip -d /tmp/wvx && cp -a /tmp/wvx/dist/. /web-vault/
-FROM ubuntu:24.04@sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289 AS debvendor
+FROM ubuntu:24.04@sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2 AS debvendor
 ENV DEBIAN_FRONTEND=noninteractive
 RUN apt-get update && \
     apt-get -y --download-only --no-install-recommends dist-upgrade && \
