@@ -1,7 +1,7 @@
 {
   "schema": "kitforge.build_recipe.v1",
   "slug": "qdrant",
-  "image": "readystack/qdrant:v1.20.3-CE-ubuntu24.04-r1",
+  "image": "readystack/qdrant:v1.20.3-CE-ubuntu24.04-r2",
   "build_method": "source-rebuild-rust",
   "source": {
     "repo": "https://github.com/qdrant/qdrant",
@@ -12,8 +12,8 @@
     "cargo_features": [],
     "_features_note": "Cargo.toml declares `default = []` \u2014 the server needs no feature flags. Explicitly NOT enabling `gpu` (pulls a GPU toolchain we cannot vendor offline) or `service_debug`/`tracing`/`tracy` (development instrumentation).",
     "_builder_note": "tonic-build compiles the gRPC .proto files at build time and requires protoc, so protobuf-compiler must be present in the BUILD stage. edition 2024 needs rust >= 1.94; the 1.95.0 builder satisfies it. libprotobuf-dev REQUIRED alongside protobuf-compiler: prost-wkt-types build.rs imports google/protobuf/{duration,timestamp}.proto, which ship in the -dev package (well-known types), not the compiler binary.",
-    "source_date_epoch": 1796191689,
-    "source_date_epoch_provenance": "the time release v1.20.3-CE-ubuntu24.04-r1 was cut (2026-12-02T06:08:09Z), by scripts/retarget.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 0e7061a7ad2e, dated 2026-12-01T11:07:18Z (source.commit_epoch).",
+    "source_date_epoch": 1796335232,
+    "source_date_epoch_provenance": "the time release v1.20.3-CE-ubuntu24.04-r2 was cut (2026-12-03T22:00:32Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 0e7061a7ad2e, dated 2026-12-01T11:07:18Z (source.commit_epoch).",
     "commit": "0e7061a7ad2e0660ca7507ad154eb2e95e6f51c6",
     "vendor_build": {
       "kind": "web_vault",

@@ -21,8 +21,8 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1796191689,
-    "tree_hash": "sha256:7197c83b62fdc40b012835c587efb2220346b8c1b07d676adfba63e9be5811a3"
+    "source_date_epoch": 1796335232,
+    "tree_hash": "sha256:3bed0af587e9f55c0897a281965c7be4ef6326af5655adb9a7f7e5b4416f26cf"
   },
   "probe": {
     "http_path": "/healthz",
@@ -31,8 +31,8 @@
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:66d8b2b505d703a357e1036e536cf54f7aa75ebf2d72a4753f078c822582df50",
-    "image_manifest_digest": "sha256:9a2ed210456d8806492087e15349c5838bd615573ab44abf23c7293590d3b6f2",
-    "name": "docker.io/readystack/qdrant:v1.20.3-CE-ubuntu24.04-r1"
+    "config_digest": "sha256:a762d71be921cfb8c4aba2a1e9749c85f16425bf5a7e910df5d45fa18642c231",
+    "image_manifest_digest": "sha256:af3d6038a3d404f5414f5e856d3a289d7c24f7aee78d6eb64411a7b4cc939e3f",
+    "name": "docker.io/readystack/qdrant:v1.20.3-CE-ubuntu24.04-r2"
   }
 }

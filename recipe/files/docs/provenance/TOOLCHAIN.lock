@@ -44,6 +44,16 @@
       "min_version": "1.20.1-6ubuntu2.12",
       "package": "libkrb5support0",
       "reason": "USN-9202-1: libkrb5support0 1.20.1-6ubuntu2.10 -> 1.20.1-6ubuntu2.12"
+    },
+    {
+      "min_version": "3.0.13-0ubuntu3.18",
+      "package": "libssl3t64",
+      "reason": "USN-9466-1: libssl3t64 3.0.13-0ubuntu3.17 -> 3.0.13-0ubuntu3.18"
+    },
+    {
+      "min_version": "3.0.13-0ubuntu3.18",
+      "package": "openssl",
+      "reason": "USN-9466-1: openssl 3.0.13-0ubuntu3.17 -> 3.0.13-0ubuntu3.18"
     }
   ],
   "binaries_from_component_images": [],
@@ -57,7 +67,7 @@
     }
   ],
   "build_method": "source-rebuild-rust",
-  "chain_id": 1372,
+  "chain_id": 1458,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
@@ -94,9 +104,9 @@
     "repo": "https://github.com/qdrant/qdrant",
     "rust_toolchain": "1.98.1",
     "rust_version_required": "1.98",
-    "source_date_epoch": 1796191689,
+    "source_date_epoch": 1796335232,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release v1.20.3-CE-ubuntu24.04-r1 was cut (2026-12-02T06:08:09Z), by scripts/retarget.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 0e7061a7ad2e, dated 2026-12-01T11:07:18Z (source.commit_epoch).",
+    "source_date_epoch_provenance": "the time release v1.20.3-CE-ubuntu24.04-r2 was cut (2026-12-03T22:00:32Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 0e7061a7ad2e, dated 2026-12-01T11:07:18Z (source.commit_epoch).",
     "vendor_build": {
       "archive": "zip",
       "dst": "/qdrant/static",

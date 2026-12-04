@@ -1,6 +1,6 @@
-image_manifest_digest=sha256:9a2ed210456d8806492087e15349c5838bd615573ab44abf23c7293590d3b6f2
-config_digest=sha256:66d8b2b505d703a357e1036e536cf54f7aa75ebf2d72a4753f078c822582df50
-tag=readystack/qdrant:v1.20.3-CE-ubuntu24.04-r1
+image_manifest_digest=sha256:af3d6038a3d404f5414f5e856d3a289d7c24f7aee78d6eb64411a7b4cc939e3f
+config_digest=sha256:a762d71be921cfb8c4aba2a1e9749c85f16425bf5a7e910df5d45fa18642c231
+tag=readystack/qdrant:v1.20.3-CE-ubuntu24.04-r2
 probe_port=6333
 probe_path=/healthz
 probe_timeout=300
